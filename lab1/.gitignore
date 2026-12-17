@@ -1,0 +1,7 @@
+/build*/
+/.tools/
+/imgui.ini
+*.log
+.DS_Store
+
+/cmake-build-*/
